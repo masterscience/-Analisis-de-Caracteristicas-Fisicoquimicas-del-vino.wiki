@@ -6,4 +6,6 @@
 
 La actividad se realizo de manera individual por Edita Talledo Flores
 
-## Referencias
+## Dataset
+
+* Red Wine Quality (https://www.kaggle.com/uciml/red-wine-quality-cortez-et-al-2009)
