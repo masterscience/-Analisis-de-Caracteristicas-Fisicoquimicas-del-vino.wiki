@@ -9,7 +9,7 @@ Archivo Rmd con el código empleado
 
 ## Dataset
 
-El conjunto de datos contiene variables fisicoquímicas de vinos portugueses y se descargo de:
+El conjunto de datos se descargo de:
 * Red Wine Quality (https://www.kaggle.com/uciml/red-wine-quality-cortez-et-al-2009)
 
 ## Autor
